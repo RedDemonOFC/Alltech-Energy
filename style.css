@@ -1,0 +1,216 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(0, 0, 20, 1);
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+body * {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: "Xmind";
+}
+
+/*Cabeçalho*/
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+    z-index: 100;
+}
+
+#logo {
+    display: flex;
+    gap: 10px;
+}
+
+#logo h1 {
+    font-size: 20px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.logo {
+    height: 30px;
+}
+
+#whatsapp a {
+    background: #25d365d8;
+    color: white 0.8;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/*Apresentação*/
+.Apresentacao {
+    background-image: url("assets/back-apresenta.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 25vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.texto  {
+    max-width: 45%;
+    color: rgb(255, 255, 255);
+    padding: 35px 60px 35px 24px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+}
+
+.texto h3 {
+    padding: 24px 0px 0px 0px;
+}
+
+/*Services*/
+.h2ser {
+    color: #0a2540;
+    padding: 12px;
+    background-color: white;
+    text-align: center;
+}
+.DivSer {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding: 20px 20px;
+}
+
+.Ser {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    flex: 1 1 calc(50% - 12px);
+    max-width: calc(50% - 12px);
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.Ser img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.Ser h3 {
+    color: #0a2540;
+    line-height: 1.2;
+    padding: 12px 0 4px;
+    margin: 0;
+    white-space: nowrap;
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+/*Informativo*/
+.h2resp {
+    color: rgba(255, 217, 0, 0.781);
+    padding: 12px;
+    text-align: center;
+}
+
+.info {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    padding: 20px 20px;
+}
+
+.pessoa {
+    width: 50%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    padding: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.pessoa img {
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    margin: 0px;
+    width: 80px;
+    height: 80px;
+}
+
+.pessoa h3, .pessoa p {
+    color: black;
+}
+
+/*Rodapé*/
+footer {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+    color: white;
+    padding: 40px 20px 0;
+}
+
+.sobre {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+.colun {
+    flex: 1 1 140px;
+}
+
+.logo-rp {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-rp img {
+    width: 48px;
+}
+
+.colun h4 {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 12px;
+}
+
+.colun p, .colun a {
+    font-size: 15px;
+    opacity: 0.85;
+    margin: 6px 0;
+}
+
+.colun a {
+    color: white;
+    text-decoration: none;
+}
+
+.direitos {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    padding: 16px;
+    margin-top: 32px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+
+
