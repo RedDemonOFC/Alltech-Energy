@@ -162,6 +162,8 @@ footer {
     background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
     color: white;
     padding: 40px 20px 0;
+    width: 100%;
+    margin-top: auto;
 }
 
 .sobre {
