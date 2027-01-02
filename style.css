@@ -26,6 +26,7 @@ header {
     align-items: center;
     padding: 8px 20px;
     z-index: 100;
+    background-color: rgba(0, 0, 20, 1);
 }
 
 #logo {
@@ -118,7 +119,7 @@ header {
     line-height: 1.2;
     padding: 12px 0 4px;
     margin: 0;
-    white-space: nowrap;
+    white-space: normal;
     font-size: clamp(14px, 2vw, 18px);
 }
 
@@ -213,4 +214,27 @@ footer {
     margin-top: 32px;
     font-size: 14px;
     opacity: 0.7;
+}
+
+/*media query*/
+@media (max-width: 600px) {
+    header {
+        background-color: rgba(0, 0, 20, 1);
+        padding: 8px 12px;
+    }
+
+    #logo h1 {
+        font-size: 16px;
+    }
+
+    #whatsapp a {
+        padding: 8px 12px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    .texto {
+        max-width: 85%;
+        padding: 24px;
+    }
 }
